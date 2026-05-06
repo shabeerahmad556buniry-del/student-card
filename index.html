@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>University ID Card</title>
+
+<style>
+  body{
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background:#e9eef5;
+    font-family:Arial;
+  }
+
+  .id-card{
+    width:380px;
+    background:white;
+    border-radius:12px;
+    box-shadow:0 8px 20px rgba(0,0,0,0.2);
+    overflow:hidden;
+    border:2px solid #003366;
+  }
+
+  .header{
+    background:#003366;
+    color:white;
+    text-align:center;
+    padding:10px;
+    font-size:18px;
+    font-weight:bold;
+  }
+
+  .content{
+    display:flex;
+    padding:15px;
+  }
+
+  .photo{
+    width:100px;
+    height:120px;
+    border:2px solid #003366;
+    border-radius:8px;
+    object-fit:cover;
+  }
+
+  .details{
+    margin-left:15px;
+    font-size:14px;
+    color:#222;
+  }
+
+  .details h3{
+    margin:0;
+    color:#003366;
+  }
+
+  .info{
+    margin:4px 0;
+  }
+
+  .footer{
+    background:#003366;
+    color:white;
+    text-align:center;
+    padding:8px;
+    font-size:12px;
+  }
+
+  .id-number{
+    margin-top:6px;
+    font-weight:bold;
+    color:#003366;
+  }
+</style>
+</head>
+
+<body>
+
+<div class="id-card">
+
+  <div class="header">
+    UNIVERSITY OF AGRICULTURE
+  </div>
+
+  <div class="content">
+    <img class="photo" src="c:\Users\SHABEER\Documents\image.jpg" alt="Student Photo">
+
+    <div class="details">
+      <h3>Shabeer Ahmad</h3>
+      <div class="info">Department: BS IT</div>
+      <div class="info">Semester: 3rd</div>
+      <div class="info">Session: 2026</div>
+      <div class="id-number">ID: UA-2026-015</div>
+    </div>
+  </div>
+
+  <div class="footer">
+    Valid for University Use Only
+  </div>
+
+</div>
+
+</body>
+</html>

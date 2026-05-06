@@ -1,1 +1,2 @@
 # student-card
+A student card is an official identification card issued by a school, college, or university to its students. It contains important details such as the student’s name, photo, roll number or ID, department, and institution name. It is used for identity verification, accessing campus facilities, exams, and student services.
